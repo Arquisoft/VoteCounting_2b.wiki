@@ -4,3 +4,8 @@
 * Sergio
 * Borja
 * Marcelo
+
+## Acuerdos
+* Integrar Bootsfaces
+* Realizar Primer recuento Referendum
+* Mostrar algun gráfico
