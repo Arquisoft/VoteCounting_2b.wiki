@@ -12,4 +12,6 @@
 
 * Para cada proceso de la lista de elecciones que recibe un usuario, se le dará la posibilidad de ver el resultado del recuento de votos (si ya está disponible).
 
-* La junta electoral podrá logearse para indicar que se puede iniciar el recuento de un proceso electoral cuya fecha límite ya ha pasado. Esto sólo debe hacerse cuando ya estén todos los votos recopilados.
+* La junta electoral podrá identificarse mediante un email y una contraseña para indicar que se puede iniciar el recuento de un proceso electoral cuya fecha límite ya ha pasado. Esto sólo debe hacerse cuando ya todos los votos de ese proceso electoral ya estén recopilados.
+
+* Para cada tipo de elección se usan unos gráficos adecuados para representar el resultado del recuento de votos.
